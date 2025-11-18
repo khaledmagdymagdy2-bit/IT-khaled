@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(0, 0, 0);
+    color: azure;
+}
+img{
+    height: 30vh;
+    height: 30vh;
+    border-radius: 10px;
+}
+
+.first-div{ 
+    height: 150px;
+    background-color: rgb(77, 77, 150);
+    border-radius: 12px;
+    text-align: end;
+
+}
+.card-images{
+    background: #445055;
+    border-radius: 12px;
+        height: fit-content;
+        width: 30%;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   flex-direction: wrap;
+   padding: 10px;
+   margin: 10px;
+
+}
+.content{
+    margin: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
